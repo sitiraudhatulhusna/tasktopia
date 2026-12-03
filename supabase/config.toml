@@ -1,0 +1,23 @@
+# Supabase CLI configuration for Tasktopia.
+# Only the Edge Function settings below matter for deployment.
+project_id = "tasktopia"
+
+# The functions verify the user's access token THEMSELVES (requireUser in
+# _shared/utils.ts), so the gateway check is turned off. Requests without a
+# valid login are still rejected with 401 by our own code.
+[functions.create-task]
+verify_jwt = false
+[functions.toggle-task]
+verify_jwt = false
+[functions.edit-task]
+verify_jwt = false
+[functions.delete-task]
+verify_jwt = false
+[functions.create-course]
+verify_jwt = false
+[functions.edit-course]
+verify_jwt = false
+[functions.delete-course]
+verify_jwt = false
+[functions.log-focus]
+verify_jwt = false
