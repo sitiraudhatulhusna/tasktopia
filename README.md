@@ -2,7 +2,7 @@ Tasktopia – Student Task Web App
 SSE3308 · Siti Raudhatul Husna binti Mohd Tarmizi
 
 Live site: https://tasktopia-gules.vercel.app
-Source code: [GitHub link]
+Source code: https://github.com/sitiraudhatulhusna/tasktopia 
 
 About
 Tasktopia is a task planner for university students. It keeps all your assignments, labs, quizzes and exams in one place, organised by course, so you never miss a deadline.
